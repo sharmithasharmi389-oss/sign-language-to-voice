@@ -102,3 +102,4 @@ while True:
 cap.release()
 file.close()
 cv2.destroyAllWindows()
+print("Feature added")
