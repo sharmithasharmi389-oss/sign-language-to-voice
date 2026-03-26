@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Language to Voice Converter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🤟 Sign Language to Voice Converter</h1>
+    <p>Real-time Gesture Recognition System</p>
+
+    <div class="video-box">
+        <img src="{{ url_for('video') }}" width="700">
+    </div>
+
+    <div class="info">
+        <h3>Status: <span class="active">Running</span></h3>
+    </div>
+</div>
+
+</body>
+</html>

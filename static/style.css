@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.video-box {
+    margin: 30px auto;
+    border: 5px solid white;
+    border-radius: 15px;
+    display: inline-block;
+    overflow: hidden;
+}
+
+.active {
+    color: #00ffcc;
+    font-weight: bold;
+}
