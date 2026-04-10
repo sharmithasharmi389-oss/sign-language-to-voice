@@ -1,23 +1,71 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Sign Language to Voice Converter</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<title>AI Sign System</title>
+
+<style>
+body{
+    background: linear-gradient(135deg,#1d2671,#c33764);
+    color:white;
+    text-align:center;
+    font-family:Segoe UI;
+}
+
+.container{
+    margin-top:100px;
+}
+
+input{
+    padding:12px;
+    border-radius:10px;
+    border:none;
+}
+
+button{
+    padding:12px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background:#00c6ff;
+    color:white;
+    cursor:pointer;
+}
+
+</style>
 </head>
+
 <body>
 
 <div class="container">
-    <h1>🤟 Sign Language to Voice Converter</h1>
-    <p>Real-time Gesture Recognition System</p>
 
-    <div class="video-box">
-        <img src="{{ url_for('video') }}" width="700">
-    </div>
+<h1>🤖 AI Sign → Voice</h1>
 
-    <div class="info">
-        <h3>Status: <span class="active">Running</span></h3>
-    </div>
+<input type="text" id="name" placeholder="Enter your name">
+
+<br>
+
+<button onclick="start()">🎥 Start Detection</button>
+
 </div>
+
+<script>
+function start(){
+    let name = document.getElementById("name").value;
+
+    fetch('/start',{
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({name:name})
+    })
+    .then(res=>res.json())
+    .then(data=>{
+        alert(data.name + " → " + data.text);
+
+        // 🔥 AUTO REDIRECT
+        window.location.href = "/dashboard";
+    });
+}
+</script>
 
 </body>
 </html>
