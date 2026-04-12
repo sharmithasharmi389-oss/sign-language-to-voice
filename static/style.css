@@ -1,20 +1,24 @@
 body {
- background: linear-gradient(135deg,#0f2027,#2c5364);
- color:white;
- font-family: 'Segoe UI';
- text-align:center;
+    text-align: center;
+    font-family: Arial;
+    background: #111;
+    color: white;
 }
 
-.container {
- margin-top:100px;
+.card {
+    margin: 20px auto;
+    padding: 20px;
+    width: 320px;
+    background: #222;
+    border-radius: 10px;
 }
 
-button {
- padding:15px;
- border:none;
- border-radius:10px;
- background:#00c6ff;
- color:white;
- font-size:18px;
- cursor:pointer;
+video {
+    width: 100%;
+    border-radius: 10px;
+}
+
+#output {
+    margin-top: 10px;
+    font-size: 24px;
 }
